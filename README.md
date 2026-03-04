@@ -1,5 +1,3 @@
-# OOP-Vehicle-Error-Handling
-
 # 🚗 SISTEM SIMULASI KENDARAAN  
 ## OOP & Error Handling (Latihan 01.4)
 
